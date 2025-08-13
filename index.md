@@ -13,13 +13,13 @@
 
 ## 2. 🚩 브랜치 구조 안내
 
-각 브랜치는 목적에 따라 **템플릿** (**template**)과 **기술 스택 학습** (**practice**)으로 구분됩니다.
+각 브랜치는 목적에 따라 **템플릿** (**template**)과 **기술 스택 학습** (**example**)으로 구분됩니다.
 
 ### main
 
 ```
 ├── template
-└── practice
+└── example
 ```
 
 ### ex) template
@@ -30,7 +30,7 @@
 └── node
 ```
 
-### ex) practice
+### ex) example
 
 ```
 ├── echart
