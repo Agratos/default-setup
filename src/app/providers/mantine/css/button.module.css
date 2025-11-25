@@ -1,0 +1,19 @@
+.root {
+  &:hover {
+    &:not([data-disabled]) {
+      filter: brightness(1.02);
+    }
+  }
+
+  &[data-disabled] {
+    background-color: var(--other-color-gray-2);
+  }
+}
+
+.active {
+  transition: transform 50ms ease-in-out;
+
+  &:active {
+    transform: scale(0.99);
+  }
+}

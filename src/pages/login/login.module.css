@@ -1,0 +1,39 @@
+.background {
+	height: 100dvh;
+	width: 100dvw;
+}
+
+.wrapper {
+	width: 440px;
+	background-color: #222222;
+	margin: auto;
+	border-radius: 8px;
+	align-items: center;
+	padding: 50px;
+}
+
+.title {
+	background-color: #555555;
+	color: #efefef;
+	font-size: 24px;
+	border-radius: 4px;
+	text-align: center;
+	margin-left: auto;
+	padding: 2px 9px 4px;
+}
+
+.loginInstructionText {
+	font-size: 18px;
+	text-align: center;
+	color: #cccccc;
+	margin-top: 20px;
+}
+
+.loginHelpMessage {
+	font-size: 16px;
+	color: #cccccc;
+	opacity: 0.6;
+	white-space: pre-wrap;
+	text-align: center;
+	letter-spacing: 0px;
+}

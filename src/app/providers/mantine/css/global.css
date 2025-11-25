@@ -1,0 +1,19 @@
+html,
+body,
+#root {
+  /* width: 1080px;
+	height: 1920px; */
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+  color: #efefef;
+  font-family: "Pretendard Variable", sans-serif;
+  font-weight: normal;
+}
+
+html,
+body {
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}

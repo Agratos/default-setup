@@ -1,0 +1,20 @@
+.root {
+  & .thumb {
+    background-color: #dddddd;
+    border-radius: var(--other-radius-full);
+    transition: background-color 100ms ease;
+  }
+
+  & .scrollbar {
+    &::before {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      transform: translateY(-50%);
+      content: "";
+      height: 2px;
+      background-color: #eeeeee;
+    }
+  }
+}

@@ -1,0 +1,25 @@
+.root {
+  bottom: 100px;
+  border-radius: 9px;
+  pointer-events: none; /* 전체 notifications 영역 비활성화 */
+}
+
+.root > * {
+  pointer-events: auto; /* 알림 하나하나만 클릭 가능하게 */
+}
+
+.notification {
+  background-color: #f5f6fa;
+  border: 1px solid rgba(173, 173, 173, 0.4);
+  text-align: center;
+  border-radius: 9px !important;
+  font-weight: var(--other-font-weight-normal) !important;
+
+  &:before {
+    display: none;
+  }
+}
+
+.notification button:hover {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}

@@ -1,0 +1,7 @@
+.logout {
+  border-radius: 16px;
+  background-color: inherit;
+  outline: none;
+  border: 1px solid var(--other-color-g20);
+  color: var(--other-color-g20);
+}

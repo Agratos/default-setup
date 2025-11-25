@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="xMidYMid meet" data-bbox="0 -0.003 513.21 146.593" viewBox="0 -0.003 513.21 146.593" xmlns="http://www.w3.org/2000/svg" data-type="color" role="presentation" aria-hidden="true" aria-label="">
+    <g>
+        <path d="M0 .09v146.5h53.24V75.57H37.06l38.08-42.12 36.06 39.89H96.04v37.95s55.6 2.79 55.6-56.61S90.99.09 90.99.09H0Z" fill="#01726f" data-color="1"></path>
+        <path d="M220.91 52.12c0 15.3-10.17 25.31-25.76 25.31h-9.22v27.56h-11.98V29.17h20.81c16.82 0 26.14 9.81 26.14 22.95Zm-11.88.49c0-8.04-4.56-13.34-15.97-13.34h-7.22v28.05h6.27c10.65 0 16.92-5.59 16.92-14.71Z" fill="#ffffff" data-color="2"></path>
+        <path d="M258.27 105.87c-17.91 0-28.29-16.87-28.29-38.64s10.38-38.94 28.29-38.94 28.45 17.26 28.45 38.94-10.46 38.64-28.45 38.64Zm0-10.4c11.55 0 17.57-11.57 17.57-28.35s-6.03-28.44-17.57-28.44-17.41 11.67-17.41 28.44 5.94 28.35 17.41 28.35Z" fill="#ffffff" data-color="2"></path>
+        <path d="M312.35 29.17v75.82h-11.98V29.17h11.98Z" fill="#ffffff" data-color="2"></path>
+        <path d="m364.15 82.13 2.66 8.44-.09-8.44V29.17h11.31v75.82h-15.08l-20.2-52.96-2.66-8.44.1 8.44v52.96h-11.31V29.17h15.78l19.5 52.96Z" fill="#ffffff" data-color="2"></path>
+        <path d="M420.42 104.98h-11.88V39.46h-20.32v-10.3h52.62v10.3h-20.41v65.52Z" fill="#ffffff" data-color="2"></path>
+        <path d="M484.79 61.93v10.3h-42.3v-10.3h42.3Z" fill="#ffffff" data-color="2"></path>
+        <path d="M513.21 29.17v75.82h-11.98V29.17h11.98Z" fill="#ffffff" data-color="2"></path>
+    </g>
+</svg>

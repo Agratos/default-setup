@@ -1,0 +1,116 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  border-radius: 16px !important;
+  background: #222222;
+  color: #cccccc;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 8px;
+  --mrt-row-border-color: transparent !important; /* MRT 내부 변수 */
+}
+
+.paper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background: transparent;
+  border: none;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: var(--other-color-g70); /* 하나로 통일 */
+}
+
+.th,
+.td {
+  background: #222222 !important;
+  border-color: #333333 !important;
+}
+
+.th {
+  z-index: 1;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.td {
+  line-height: 1.4;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.selectedRow td {
+  background: #2f2f2f !important;
+}
+
+/* ================== 헤더: 컨트롤/리사이즈/드래그 버튼 숨김 ================== */
+.th :global(.mrt-column-actions-button),
+.th :global(.mrt-sort-button),
+.th :global(.mrt-resize-handle),
+.th :global(.mrt-drag-handle) {
+  display: none !important;
+}
+
+/* ================== 헤더: 2단 헤더 구분선 ================== */
+.table thead tr:nth-child(1) th[rowspan] {
+  vertical-align: bottom;
+  padding-bottom: 8px;
+  border-bottom: none !important;
+}
+
+.table thead tr:nth-child(1) th:not([rowspan]) {
+  border-bottom: 2px solid var(--other-color-g30) !important;
+}
+
+.table thead tr:nth-child(2) th {
+  border-top: none !important;
+}
+
+/* ================== 바디 ================== */
+.table tbody {
+  flex: 1;
+  background-color: inherit !important;
+}
+
+.table tbody tr {
+  box-shadow: none !important;
+  border-bottom: none !important;
+}
+
+.table tbody td {
+  border-bottom: 1px solid var(--other-color-g40) !important;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 2px solid var(--other-color-g30) !important;
+}
+
+/* ================== 헤더 폭 꽉 채우기 (MRT 내부 구조용) ================== */
+.table :global(.mrt-table-head-cell) {
+  overflow: hidden;
+}
+
+.table :global(.mrt-table-head-cell-content) {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+}
+
+.table :global(.mrt-table-head-cell-content-wrapper),
+.table :global(.mrt-table-head-cell-labels) {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}

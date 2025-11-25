@@ -1,0 +1,32 @@
+.root {
+  flex: 1;
+  flex-direction: row;
+  justify-content: flex-end;
+  padding: 8px 16px;
+}
+
+.pageCounter {
+  margin-right: 60px;
+  color: var(--other-color-g20);
+}
+
+.buttonContainer {
+  width: 100px;
+  justify-content: space-between;
+}
+
+.button {
+  stroke-width: 4px;
+  height: 30px;
+  width: 30px;
+  cursor: pointer;
+  color: var(--other-color-g20);
+}
+.button:hover {
+  color: var(--other-color-blue);
+  background-color: inherit;
+}
+.button[data-disabled="true"] {
+  color: var(--other-color-g40);
+  cursor: not-allowed;
+}
