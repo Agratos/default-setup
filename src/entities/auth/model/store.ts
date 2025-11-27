@@ -16,7 +16,7 @@ export const useAuthStore = create<AuthStore>()(
 		(set) => ({
 			...initialAuth,
 			setSession: (s) => set({ session: s }, 'auth:setSession'),
-			clearSession: () => set({ ...initialAuth }, 'auth:clearSession'),
+			clearSession: () => set({ session: null }, 'auth:clearSession'),
 		}),
 		'AuthStore',
 		{
